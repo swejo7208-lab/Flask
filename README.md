@@ -1,2 +1,3 @@
 # Flask
-This repo contains basics of flask 
+This repo contains basics of flask.
+
