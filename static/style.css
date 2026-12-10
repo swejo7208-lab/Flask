@@ -1,0 +1,22 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+nav a {
+    color: Yellow;
+    text-decoration: none;
+    margin-right: 15px;
+}
+.content {
+    padding: 20px;
+}
+.flash{
+    background-color:#d4edda;
+    padding:10px;
+    border-radius:5px;
+}

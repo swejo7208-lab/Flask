@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>
+            Subjects
+        </h1>
+        <ul>
+            {% for subject in subjects %}
+                <li>{{ subject }}</li>
+            {% endfor %}
+            {% if subjects|length > 3%}
+                    <p>You have many subjects!</p>
+                    {% else %}
+                    <p>You have a few subjects.</p>
+                {% endif %}
+        </ul>
+    </body>
+</html>
